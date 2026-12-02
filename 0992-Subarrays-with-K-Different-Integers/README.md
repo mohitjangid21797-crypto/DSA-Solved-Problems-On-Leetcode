@@ -42,7 +42,7 @@ Example 2:
 ## Solution
 
 - **Language**: C++
-- **Runtime**: 59 ms
+- **Runtime**: 54 ms
 - **Memory**: 50.8 MB
 
 ---
