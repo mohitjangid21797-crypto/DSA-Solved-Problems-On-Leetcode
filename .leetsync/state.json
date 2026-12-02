@@ -1,18 +1,43 @@
 {
   "v": 1,
-  "updatedAt": 1796214823070,
+  "updatedAt": 1796215007717,
   "devices": {
     "6a2d479d-a77c-4a04-a66a-e875623ca921": {
-      "lastSeen": 1796214822379
+      "lastSeen": 1796215006908
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "15": {
+      "attempts": 1,
+      "bestMemory": "29.2 MB (Beats 40%)",
+      "bestRuntime": "47 ms (Beats 69%)",
+      "date": "2026-12-02",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-02",
+      "folderName": "0015-3Sum",
+      "language": "C++",
+      "number": 15,
+      "slug": "3sum",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "title": "3Sum",
+      "at": 1796215006908
+    }
+  },
+  "achievements": {
+    "first_blood": 1796214838211
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-02"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "1b8a1123-38ac-4fac-aeeb-5a5a63ad3b6a",
