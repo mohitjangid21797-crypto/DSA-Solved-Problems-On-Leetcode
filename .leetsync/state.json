@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "updatedAt": 1796214823070,
+  "devices": {
+    "6a2d479d-a77c-4a04-a66a-e875623ca921": {
+      "lastSeen": 1796214822379
+    }
+  },
+  "problems": {},
+  "achievements": {},
+  "sheets": {},
+  "days": [],
+  "bests": {
+    "longestStreak": 0,
+    "pushes": 0
+  },
+  "identity": {
+    "installId": "1b8a1123-38ac-4fac-aeeb-5a5a63ad3b6a",
+    "at": 1796214536634,
+    "name": "Mohit Suthar",
+    "nameAt": 1796214673914
+  }
+}
