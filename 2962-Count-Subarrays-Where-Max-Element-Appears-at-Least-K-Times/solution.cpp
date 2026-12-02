@@ -1,19 +1,19 @@
 class Solution {
 public:
     long long countSubarrays(vector<int>& arr, int k) {
-     int start = 0 , end = 0 ,count = 0 , n = arr.size();
-     int maxElement = INT_MIN;
-     for(int i = 0  ;i<arr.size() ; i++)
-     {
-        if(maxElement<arr[i])
+      long long maxElement = INT_MIN;
+      for(int i = 0 ; i<arr.size() ; i++)   
+      {
+        if(arr[i]>maxElement)
         maxElement = arr[i];
-     }
-     long long total = 0;
-     while(end<arr.size())
-     {
+      }
+      long long start = 0 , end = 0 , count = 0 , total = 0;
+      long long  n = arr.size();
+      while(end<arr.size())
+      {
         if(arr[end]==maxElement)
         count++;
-        while(count==k)
+        while(count==k&&start<=end)
         {
             total+=(n-end);
             if(arr[start]==maxElement)
@@ -21,7 +21,7 @@ public:
             start++;
         }
         end++;
-     }
-     return total;
+      }
+      return total;
     }
 };
