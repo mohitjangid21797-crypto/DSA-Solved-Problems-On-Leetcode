@@ -1,15 +1,40 @@
 <div align="center">
-  <a href="https://leetcode.com/u/IQ4F840Csl/"><img src="./assets/leetcode-banner2.svg" width="100%" alt="Mohit Suthar - LeetCode profile" /></a>
+
+<h1>LeetCode Solutions</h1>
+<p><em>Automatically synced with every accepted submission</em></p>
+
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-1%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-0%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-1%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".leetsync/stats-light.svg">
+  <img alt="Progress, languages and quick stats" src=".leetsync/stats-dark.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".leetsync/calendar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".leetsync/calendar-light.svg">
+  <img alt="Solve activity over the last year" src=".leetsync/calendar-dark.svg">
+</picture>
+
 </div>
 
-<h1 align="center">DSA Solved Problems on LeetCode</h1>
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FFA116&center=true&vCenter=true&width=700&height=40&lines=Clean+C%2B%2B+solutions+with+intuition;Multiple+approaches+per+problem;Complexity+analysis+for+every+solution" alt="Typing animation" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://leetcode.com/u/IQ4F840Csl/"><img src="./assets/icon-leetcode.svg" width="130" alt="LeetCode" /></a>
-  <img src="./assets/icon-cpp.svg" width="130" alt="C++" />
-  <a href="https://github.com/mohitjangid21797-crypto"><img src="./assets/icon-github.svg" width="130" alt="GitHub" /></a>
-</p>
+### ALL SOLUTIONS
+
+</div>
+
+| # | Problem | Difficulty | Language | Date |
+|:---:|:--------|:----------:|:--------:|:----:|
+| 15 | [3Sum](problems/0015-3Sum) | 🟧 Medium | `C++` | 2026-12-02 |
+
+---
+
+<div align="center">
+
+<sub>Auto-synced by <strong>LeetSync</strong> · Built by <a href="https://deveshsamant.in/">Devesh Samant</a></sub>
+
+</div>
