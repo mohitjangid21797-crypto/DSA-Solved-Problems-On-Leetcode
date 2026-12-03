@@ -40,7 +40,7 @@ Example 3:
 
 - **Language**: C++
 - **Runtime**: 1 ms
-- **Memory**: 17.2 MB
+- **Memory**: 17 MB
 
 ---
 
